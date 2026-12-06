@@ -18,7 +18,7 @@ import { join } from 'node:path';
 const IN_DIR = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // Node budget for the whole set (phase-1 plus phase-2 nodes): about 12 s on a fast desktop core, tables included.
-const TOTAL_NODES = 500_000_000;
+const TOTAL_NODES = 750_000_000;
 
 // ---------------------------------------------------------------------------------------------------------------
 // Cubie model. Corners URF UFL ULB UBR DFR DLF DBL DRB, edges UR UF UL UB DR DF DL DB FR FL BL BR. Corner
